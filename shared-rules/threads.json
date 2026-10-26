@@ -1,0 +1,12 @@
+{
+  "id": "threads",
+  "name": "Threads",
+  "package": "com.instagram.barcelona",
+  "features": [
+    {
+      "id": "comments",
+      "name": "Block Replies",
+      "detector": "threads_comments"
+    }
+  ]
+}

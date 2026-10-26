@@ -1,0 +1,15 @@
+{
+  "id": "tiktok",
+  "name": "TikTok",
+  "package": "com.zhiliaoapp.musically",
+  "packages": [
+    "com.ss.android.ugc.trill"
+  ],
+  "features": [
+    {
+      "id": "comments",
+      "name": "Block Comments",
+      "detector": "tiktok_comments"
+    }
+  ]
+}

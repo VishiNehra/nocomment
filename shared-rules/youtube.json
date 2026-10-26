@@ -1,0 +1,12 @@
+{
+  "id": "youtube",
+  "name": "YouTube",
+  "package": "com.google.android.youtube",
+  "features": [
+    {
+      "id": "comments",
+      "name": "Block Comments",
+      "detector": "youtube_comments"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoComment.</string>
+    <string name="accessibility_service_label">NoComment.</string>
+    <string name="accessibility_service_description">NoComment reads the on-screen layout of the social apps you enable (Instagram, Facebook, Threads, YouTube, TikTok, and LinkedIn) to detect comment sections and press Back to close them. Screen content is processed on this device only. It is not stored, logged, or sent anywhere.</string>
+</resources>

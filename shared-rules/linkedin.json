@@ -1,0 +1,12 @@
+{
+  "id": "linkedin",
+  "name": "LinkedIn",
+  "package": "com.linkedin.android",
+  "features": [
+    {
+      "id": "comments",
+      "name": "Block Comments",
+      "detector": "linkedin_comments"
+    }
+  ]
+}

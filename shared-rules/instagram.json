@@ -1,0 +1,12 @@
+{
+  "id": "instagram",
+  "name": "Instagram",
+  "package": "com.instagram.android",
+  "features": [
+    {
+      "id": "comments",
+      "name": "Block Comments",
+      "detector": "instagram_comments"
+    }
+  ]
+}

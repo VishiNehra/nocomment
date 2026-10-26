@@ -1,0 +1,12 @@
+{
+  "id": "facebook",
+  "name": "Facebook",
+  "package": "com.facebook.katana",
+  "features": [
+    {
+      "id": "comments",
+      "name": "Block Comments",
+      "detector": "facebook_comments"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/app/release/
+android/local.properties
+*.iml
+
+# IDE — keep android run configs, ignore the rest
+.idea/
+!android/.idea/
+android/.idea/workspace.xml
+android/.idea/caches/
+android/.idea/deploymentTargetSelector.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Copied at build time
+android/app/src/main/assets/rules/
